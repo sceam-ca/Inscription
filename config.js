@@ -5,5 +5,5 @@
 //  index.html ni dans recommandation.html.
 // =====================================================================
 window.SCEAM_CONFIG = {
-  URL_SCRIPT: 'https://script.google.com/macros/s/AKfycbyJXYUrz2PFmFoUKU7Naag8M3nDrxqQXuOkRwLm0qMe3nddSNzuBhY3MFMOgk0WNdA7ug/exec'
+  URL_SCRIPT: 'https://script.google.com/macros/s/AKfycbw-8c3GXbFCXjc4btQgw2TVCVhqKf41RY0OSXeNoEqGQXYRxi8PjbOc6pgDL4XEHO9hNA/exec'
 };
